@@ -1,0 +1,23 @@
+# Z-Transform and Pole-Zero Plot demonstration
+# Install once if needed:
+# pip install numpy matplotlib scipy
+
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.signal import tf2zpk
+
+# -------------------------------------------------
+# 1. Define a discrete-time sequence:
+#    x[n] = (0.5)^n u[n]
+# -------------------------------------------------
+n = np.arange(0, 15)
+x = (0.5) ** n
+
+# Plot the sequence
+plt.figure(figsize=(7, 3))
+plt.stem(n, x, basefmt=" ")
+plt.title("Discrete-Time Sequence: x[n] = (0.5)^n u[n]")
+plt.xlabel("n")
+plt.ylabel("x[n]")
+plt.grid(True)
+plt.show()
